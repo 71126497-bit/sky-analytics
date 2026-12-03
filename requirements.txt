@@ -1,0 +1,14 @@
+
+streamlit
+pandas
+numpy
+scikit-learn==1.9.1
+plotly
+openpyxl
+joblib
+supabase
+python-dotenv
+python-telegram-bot
+fastapi
+uvicorn
+graphviz
