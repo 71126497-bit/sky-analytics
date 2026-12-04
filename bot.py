@@ -321,7 +321,23 @@ def main():
     print("Esperando mensajes de Telegram...")
     print("================================")
 
-    app.run_polling()
+  
+    render_url = os.getenv("RENDER_EXTERNAL_URL")
+
+    if render_url:
+        puerto = int(os.getenv("PORT", "10000"))
+        secreto = os.environ["WEBHOOK_SECRET"]
+
+        app.run_webhook(
+            listen="0.0.0.0",
+            port=puerto,
+            url_path="telegram",
+            webhook_url=f"{render_url}/telegram",
+            secret_token=secreto
+        )
+
+    else:
+        app.run_polling()
 
 
 if __name__ == "__main__":

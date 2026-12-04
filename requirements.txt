@@ -8,7 +8,7 @@ openpyxl
 joblib
 supabase
 python-dotenv
-python-telegram-bot
+python-telegram-bot[webhooks]
 fastapi
 uvicorn
 graphviz
