@@ -704,11 +704,15 @@ elif menu == "💬 Chatbot":
     </div>
     """, unsafe_allow_html=True)
 
-    st.info(
-        "La integración con Telegram "
-        "todavía está st.success("Chatbot de Telegram activo e integrado con SKY Analytics.")
-st.link_button("Abrir chatbot de Telegram", "https://t.me/SkyAnalyticsUC_bot")."
+  
+    st.success("Chatbot de Telegram integrado con SKY Analytics.")
+
+    st.link_button(
+        "💬 Abrir chatbot de Telegram",
+        "https://t.me/SkyAnalyticsUC_bot"
     )
+
+
 
 
 # PIE DE PAGINA
