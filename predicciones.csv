@@ -1,201 +1,201 @@
 fecha,ruta,pasajeros_reales,pasajeros_predichos
-2024-12-01,Lima–Arequipa,12621,10837
-2025-01-01,Lima–Arequipa,14078,12837
-2025-02-01,Lima–Arequipa,14756,13741
-2025-03-01,Lima–Arequipa,14137,13992
-2025-04-01,Lima–Arequipa,14583,13245
-2025-05-01,Lima–Arequipa,14153,13220
-2025-06-01,Lima–Arequipa,13741,13086
-2025-07-01,Lima–Arequipa,14383,12573
-2025-08-01,Lima–Arequipa,10967,12986
-2025-09-01,Lima–Arequipa,11352,10833
-2025-10-01,Lima–Arequipa,10786,10380
-2025-11-01,Lima–Arequipa,11218,10846
-2025-12-01,Lima–Arequipa,13726,10893
-2026-01-01,Lima–Arequipa,14468,13487
-2026-02-01,Lima–Arequipa,15338,14166
-2026-03-01,Lima–Arequipa,14405,14160
-2026-04-01,Lima–Arequipa,14610,13409
-2026-05-01,Lima–Arequipa,14250,13131
-2026-06-01,Lima–Arequipa,13356,13087
-2026-07-01,Lima–Arequipa,15547,12323
-2024-12-01,Lima–Cusco,12061,9667
-2025-01-01,Lima–Cusco,13235,12057
-2025-02-01,Lima–Cusco,13736,13073
-2025-03-01,Lima–Cusco,13772,12931
-2025-04-01,Lima–Cusco,13179,12667
-2025-05-01,Lima–Cusco,13034,12086
-2025-06-01,Lima–Cusco,11969,11831
-2025-07-01,Lima–Cusco,12810,11182
-2025-08-01,Lima–Cusco,10562,11564
-2025-09-01,Lima–Cusco,10641,10383
-2025-10-01,Lima–Cusco,10638,9841
-2025-11-01,Lima–Cusco,10629,10348
-2025-12-01,Lima–Cusco,12343,10257
-2026-01-01,Lima–Cusco,13595,12117
-2026-02-01,Lima–Cusco,13722,13134
-2026-03-01,Lima–Cusco,13827,12902
-2026-04-01,Lima–Cusco,13960,12612
-2026-05-01,Lima–Cusco,13570,12619
-2026-06-01,Lima–Cusco,12736,12286
-2026-07-01,Lima–Cusco,13731,11575
-2024-12-01,Lima–Piura,13936,11345
-2025-01-01,Lima–Piura,14364,13798
-2025-02-01,Lima–Piura,16414,14435
-2025-03-01,Lima–Piura,14957,15154
-2025-04-01,Lima–Piura,15564,14299
-2025-05-01,Lima–Piura,15122,13920
-2025-06-01,Lima–Piura,13853,14010
-2025-07-01,Lima–Piura,15210,12882
-2025-08-01,Lima–Piura,12338,13655
-2025-09-01,Lima–Piura,12377,12181
-2025-10-01,Lima–Piura,11059,11395
-2025-11-01,Lima–Piura,12375,11173
-2025-12-01,Lima–Piura,14357,11791
-2026-01-01,Lima–Piura,14978,14348
-2026-02-01,Lima–Piura,16120,14649
-2026-03-01,Lima–Piura,15310,14939
-2026-04-01,Lima–Piura,15635,14339
-2026-05-01,Lima–Piura,15565,14091
-2026-06-01,Lima–Piura,14653,14228
-2026-07-01,Lima–Piura,16077,13462
-2024-12-01,Santiago–Antofagasta,7325,6264
-2025-01-01,Santiago–Antofagasta,8381,7489
-2025-02-01,Santiago–Antofagasta,8770,8236
-2025-03-01,Santiago–Antofagasta,7871,8411
-2025-04-01,Santiago–Antofagasta,8663,7536
-2025-05-01,Santiago–Antofagasta,8242,7775
-2025-06-01,Santiago–Antofagasta,8263,7766
-2025-07-01,Santiago–Antofagasta,8263,7457
-2025-08-01,Santiago–Antofagasta,6938,7500
-2025-09-01,Santiago–Antofagasta,6252,6544
-2025-10-01,Santiago–Antofagasta,6648,5833
-2025-11-01,Santiago–Antofagasta,6242,6267
-2025-12-01,Santiago–Antofagasta,8211,6158
-2026-01-01,Santiago–Antofagasta,7422,8033
-2026-02-01,Santiago–Antofagasta,8758,7822
-2026-03-01,Santiago–Antofagasta,9061,8045
-2026-04-01,Santiago–Antofagasta,8510,8569
-2026-05-01,Santiago–Antofagasta,8308,7844
-2026-06-01,Santiago–Antofagasta,8465,7490
-2026-07-01,Santiago–Antofagasta,8353,7640
-2024-12-01,Santiago–Calama,8659,7427
-2025-01-01,Santiago–Calama,9249,8903
-2025-02-01,Santiago–Calama,8894,9038
-2025-03-01,Santiago–Calama,9220,8625
-2025-04-01,Santiago–Calama,9015,8579
-2025-05-01,Santiago–Calama,9270,8512
-2025-06-01,Santiago–Calama,8851,8507
-2025-07-01,Santiago–Calama,9221,8250
-2025-08-01,Santiago–Calama,7974,8308
-2025-09-01,Santiago–Calama,7125,7568
-2025-10-01,Santiago–Calama,7845,6666
-2025-11-01,Santiago–Calama,7003,7273
-2025-12-01,Santiago–Calama,9318,6960
-2026-01-01,Santiago–Calama,9236,8923
-2026-02-01,Santiago–Calama,9507,9343
-2026-03-01,Santiago–Calama,9173,8868
-2026-04-01,Santiago–Calama,9328,8638
-2026-05-01,Santiago–Calama,9597,8562
-2026-06-01,Santiago–Calama,9147,8782
-2026-07-01,Santiago–Calama,10145,8415
-2024-12-01,Santiago–Concepción,9904,6954
-2025-01-01,Santiago–Concepción,10136,9745
-2025-02-01,Santiago–Concepción,10878,10256
-2025-03-01,Santiago–Concepción,10661,10033
-2025-04-01,Santiago–Concepción,10391,9870
-2025-05-01,Santiago–Concepción,10028,9408
-2025-06-01,Santiago–Concepción,9604,9117
-2025-07-01,Santiago–Concepción,10484,8785
-2025-08-01,Santiago–Concepción,8221,9338
-2025-09-01,Santiago–Concepción,7316,7992
-2025-10-01,Santiago–Concepción,7817,6781
-2025-11-01,Santiago–Concepción,7823,7489
-2025-12-01,Santiago–Concepción,9769,7725
-2026-01-01,Santiago–Concepción,10477,9617
-2026-02-01,Santiago–Concepción,10973,10299
-2026-03-01,Santiago–Concepción,10033,10179
-2026-04-01,Santiago–Concepción,10124,9379
-2026-05-01,Santiago–Concepción,10422,9117
-2026-06-01,Santiago–Concepción,9663,9499
-2026-07-01,Santiago–Concepción,10948,8947
-2024-12-01,Santiago–Iquique,10349,7903
-2025-01-01,Santiago–Iquique,11184,10156
-2025-02-01,Santiago–Iquique,11299,11269
-2025-03-01,Santiago–Iquique,11604,10758
-2025-04-01,Santiago–Iquique,11280,10704
-2025-05-01,Santiago–Iquique,10675,10437
-2025-06-01,Santiago–Iquique,10938,9845
-2025-07-01,Santiago–Iquique,11449,9951
-2025-08-01,Santiago–Iquique,9385,10416
-2025-09-01,Santiago–Iquique,8982,8979
-2025-10-01,Santiago–Iquique,8452,8224
-2025-11-01,Santiago–Iquique,8876,8264
-2025-12-01,Santiago–Iquique,9884,8508
-2026-01-01,Santiago–Iquique,11937,10090
-2026-02-01,Santiago–Iquique,11843,11434
-2026-03-01,Santiago–Iquique,11622,11345
-2026-04-01,Santiago–Iquique,11636,10605
-2026-05-01,Santiago–Iquique,11423,10541
-2026-06-01,Santiago–Iquique,10888,10391
-2026-07-01,Santiago–Iquique,10773,9935
-2024-12-01,Santiago–La Serena,14456,12271
-2025-01-01,Santiago–La Serena,15401,14621
-2025-02-01,Santiago–La Serena,16806,15267
-2025-03-01,Santiago–La Serena,16978,15750
-2025-04-01,Santiago–La Serena,16233,15762
-2025-05-01,Santiago–La Serena,16031,14872
-2025-06-01,Santiago–La Serena,16102,14523
-2025-07-01,Santiago–La Serena,16077,14663
-2025-08-01,Santiago–La Serena,12935,14642
-2025-09-01,Santiago–La Serena,12951,12456
-2025-10-01,Santiago–La Serena,12295,11963
-2025-11-01,Santiago–La Serena,13176,12248
-2025-12-01,Santiago–La Serena,14626,12675
-2026-01-01,Santiago–La Serena,16112,14648
-2026-02-01,Santiago–La Serena,17296,15561
-2026-03-01,Santiago–La Serena,16979,16135
-2026-04-01,Santiago–La Serena,16663,15654
-2026-05-01,Santiago–La Serena,16441,15037
-2026-06-01,Santiago–La Serena,16138,14858
-2026-07-01,Santiago–La Serena,16604,14638
-2024-12-01,Santiago–Puerto Montt,11464,9376
-2025-01-01,Santiago–Puerto Montt,12054,11330
-2025-02-01,Santiago–Puerto Montt,12370,11972
-2025-03-01,Santiago–Puerto Montt,11732,11694
-2025-04-01,Santiago–Puerto Montt,12094,11100
-2025-05-01,Santiago–Puerto Montt,12534,11107
-2025-06-01,Santiago–Puerto Montt,11075,11547
-2025-07-01,Santiago–Puerto Montt,12072,10479
-2025-08-01,Santiago–Puerto Montt,9990,10763
-2025-09-01,Santiago–Puerto Montt,9795,9814
-2025-10-01,Santiago–Puerto Montt,9175,9073
-2025-11-01,Santiago–Puerto Montt,9269,9087
-2025-12-01,Santiago–Puerto Montt,11890,9046
-2026-01-01,Santiago–Puerto Montt,12615,11682
-2026-02-01,Santiago–Puerto Montt,12759,12449
-2026-03-01,Santiago–Puerto Montt,12201,11927
-2026-04-01,Santiago–Puerto Montt,13106,11328
-2026-05-01,Santiago–Puerto Montt,12726,11753
-2026-06-01,Santiago–Puerto Montt,11382,11702
-2026-07-01,Santiago–Puerto Montt,12093,10458
-2024-12-01,Santiago–Temuco,15755,13034
-2025-01-01,Santiago–Temuco,16784,15604
-2025-02-01,Santiago–Temuco,17848,16538
-2025-03-01,Santiago–Temuco,16506,16660
-2025-04-01,Santiago–Temuco,16987,15591
-2025-05-01,Santiago–Temuco,16916,15391
-2025-06-01,Santiago–Temuco,16964,15682
-2025-07-01,Santiago–Temuco,16460,15519
-2025-08-01,Santiago–Temuco,14196,15142
-2025-09-01,Santiago–Temuco,12751,13480
-2025-10-01,Santiago–Temuco,12803,12255
-2025-11-01,Santiago–Temuco,13793,12586
-2025-12-01,Santiago–Temuco,16482,13552
-2026-01-01,Santiago–Temuco,16618,16192
-2026-02-01,Santiago–Temuco,18014,16351
-2026-03-01,Santiago–Temuco,16933,16565
-2026-04-01,Santiago–Temuco,17145,15942
-2026-05-01,Santiago–Temuco,17103,15515
-2026-06-01,Santiago–Temuco,16618,15723
-2026-07-01,Santiago–Temuco,17453,15275
+2024-12-01,Lima–Arequipa,12621,12544
+2025-01-01,Lima–Arequipa,14078,13258
+2025-02-01,Lima–Arequipa,14756,14302
+2025-03-01,Lima–Arequipa,14137,13886
+2025-04-01,Lima–Arequipa,14583,14157
+2025-05-01,Lima–Arequipa,14153,14043
+2025-06-01,Lima–Arequipa,13741,13536
+2025-07-01,Lima–Arequipa,14383,13838
+2025-08-01,Lima–Arequipa,10967,12280
+2025-09-01,Lima–Arequipa,11352,11185
+2025-10-01,Lima–Arequipa,10786,10819
+2025-11-01,Lima–Arequipa,11218,10872
+2025-12-01,Lima–Arequipa,13726,12611
+2026-01-01,Lima–Arequipa,14468,13769
+2026-02-01,Lima–Arequipa,15338,14783
+2026-03-01,Lima–Arequipa,14405,14417
+2026-04-01,Lima–Arequipa,14610,14500
+2026-05-01,Lima–Arequipa,14250,14223
+2026-06-01,Lima–Arequipa,13356,13627
+2026-07-01,Lima–Arequipa,15547,13707
+2024-12-01,Lima–Cusco,12061,11338
+2025-01-01,Lima–Cusco,13235,12341
+2025-02-01,Lima–Cusco,13736,13432
+2025-03-01,Lima–Cusco,13772,13005
+2025-04-01,Lima–Cusco,13179,13458
+2025-05-01,Lima–Cusco,13034,13067
+2025-06-01,Lima–Cusco,11969,12481
+2025-07-01,Lima–Cusco,12810,12427
+2025-08-01,Lima–Cusco,10562,10808
+2025-09-01,Lima–Cusco,10641,10163
+2025-10-01,Lima–Cusco,10638,10038
+2025-11-01,Lima–Cusco,10629,10422
+2025-12-01,Lima–Cusco,12343,12090
+2026-01-01,Lima–Cusco,13595,12872
+2026-02-01,Lima–Cusco,13722,13803
+2026-03-01,Lima–Cusco,13827,13147
+2026-04-01,Lima–Cusco,13960,13533
+2026-05-01,Lima–Cusco,13570,13411
+2026-06-01,Lima–Cusco,12736,12942
+2026-07-01,Lima–Cusco,13731,13028
+2024-12-01,Lima–Piura,13936,13056
+2025-01-01,Lima–Piura,14364,14125
+2025-02-01,Lima–Piura,16414,14930
+2025-03-01,Lima–Piura,14957,14984
+2025-04-01,Lima–Piura,15564,15138
+2025-05-01,Lima–Piura,15122,15063
+2025-06-01,Lima–Piura,13853,14467
+2025-07-01,Lima–Piura,15210,14428
+2025-08-01,Lima–Piura,12338,12922
+2025-09-01,Lima–Piura,12377,12131
+2025-10-01,Lima–Piura,11059,11888
+2025-11-01,Lima–Piura,12375,11608
+2025-12-01,Lima–Piura,14357,13448
+2026-01-01,Lima–Piura,14978,14523
+2026-02-01,Lima–Piura,16120,15471
+2026-03-01,Lima–Piura,15310,15103
+2026-04-01,Lima–Piura,15635,15298
+2026-05-01,Lima–Piura,15565,15150
+2026-06-01,Lima–Piura,14653,14730
+2026-07-01,Lima–Piura,16077,14906
+2024-12-01,Santiago–Antofagasta,7325,8188
+2025-01-01,Santiago–Antofagasta,8381,8487
+2025-02-01,Santiago–Antofagasta,8770,9030
+2025-03-01,Santiago–Antofagasta,7871,8267
+2025-04-01,Santiago–Antofagasta,8663,8274
+2025-05-01,Santiago–Antofagasta,8242,8180
+2025-06-01,Santiago–Antofagasta,8263,7733
+2025-07-01,Santiago–Antofagasta,8263,8274
+2025-08-01,Santiago–Antofagasta,6938,6572
+2025-09-01,Santiago–Antofagasta,6252,6243
+2025-10-01,Santiago–Antofagasta,6648,5930
+2025-11-01,Santiago–Antofagasta,6242,6405
+2025-12-01,Santiago–Antofagasta,8211,7902
+2026-01-01,Santiago–Antofagasta,7422,8739
+2026-02-01,Santiago–Antofagasta,8758,8819
+2026-03-01,Santiago–Antofagasta,9061,8122
+2026-04-01,Santiago–Antofagasta,8510,8624
+2026-05-01,Santiago–Antofagasta,8308,8459
+2026-06-01,Santiago–Antofagasta,8465,7902
+2026-07-01,Santiago–Antofagasta,8353,8355
+2024-12-01,Santiago–Calama,8659,8806
+2025-01-01,Santiago–Calama,9249,9505
+2025-02-01,Santiago–Calama,8894,10076
+2025-03-01,Santiago–Calama,9220,8878
+2025-04-01,Santiago–Calama,9015,9114
+2025-05-01,Santiago–Calama,9270,8838
+2025-06-01,Santiago–Calama,8851,8579
+2025-07-01,Santiago–Calama,9221,8975
+2025-08-01,Santiago–Calama,7974,7407
+2025-09-01,Santiago–Calama,7125,7149
+2025-10-01,Santiago–Calama,7845,6848
+2025-11-01,Santiago–Calama,7003,7425
+2025-12-01,Santiago–Calama,9318,8806
+2026-01-01,Santiago–Calama,9236,9713
+2026-02-01,Santiago–Calama,9507,10124
+2026-03-01,Santiago–Calama,9173,9236
+2026-04-01,Santiago–Calama,9328,9270
+2026-05-01,Santiago–Calama,9597,9052
+2026-06-01,Santiago–Calama,9147,8801
+2026-07-01,Santiago–Calama,10145,9243
+2024-12-01,Santiago–Concepción,9904,8974
+2025-01-01,Santiago–Concepción,10136,9995
+2025-02-01,Santiago–Concepción,10878,10774
+2025-03-01,Santiago–Concepción,10661,10243
+2025-04-01,Santiago–Concepción,10391,10512
+2025-05-01,Santiago–Concepción,10028,10222
+2025-06-01,Santiago–Concepción,9604,9598
+2025-07-01,Santiago–Concepción,10484,9802
+2025-08-01,Santiago–Concepción,8221,8352
+2025-09-01,Santiago–Concepción,7316,7812
+2025-10-01,Santiago–Concepción,7817,7272
+2025-11-01,Santiago–Concepción,7823,7582
+2025-12-01,Santiago–Concepción,9769,9249
+2026-01-01,Santiago–Concepción,10477,10212
+2026-02-01,Santiago–Concepción,10973,10983
+2026-03-01,Santiago–Concepción,10033,10361
+2026-04-01,Santiago–Concepción,10124,10328
+2026-05-01,Santiago–Concepción,10422,9942
+2026-06-01,Santiago–Concepción,9663,9589
+2026-07-01,Santiago–Concepción,10948,9900
+2024-12-01,Santiago–Iquique,10349,9860
+2025-01-01,Santiago–Iquique,11184,10722
+2025-02-01,Santiago–Iquique,11299,11564
+2025-03-01,Santiago–Iquique,11604,10914
+2025-04-01,Santiago–Iquique,11280,11316
+2025-05-01,Santiago–Iquique,10675,11056
+2025-06-01,Santiago–Iquique,10938,10396
+2025-07-01,Santiago–Iquique,11449,10812
+2025-08-01,Santiago–Iquique,9385,9367
+2025-09-01,Santiago–Iquique,8982,8911
+2025-10-01,Santiago–Iquique,8452,8584
+2025-11-01,Santiago–Iquique,8876,8634
+2025-12-01,Santiago–Iquique,9884,10257
+2026-01-01,Santiago–Iquique,11937,10784
+2026-02-01,Santiago–Iquique,11843,11917
+2026-03-01,Santiago–Iquique,11622,11289
+2026-04-01,Santiago–Iquique,11636,11598
+2026-05-01,Santiago–Iquique,11423,11297
+2026-06-01,Santiago–Iquique,10888,10818
+2026-07-01,Santiago–Iquique,10773,11063
+2024-12-01,Santiago–La Serena,14456,13584
+2025-01-01,Santiago–La Serena,15401,14715
+2025-02-01,Santiago–La Serena,16806,15764
+2025-03-01,Santiago–La Serena,16978,15619
+2025-04-01,Santiago–La Serena,16233,16356
+2025-05-01,Santiago–La Serena,16031,16081
+2025-06-01,Santiago–La Serena,16102,15448
+2025-07-01,Santiago–La Serena,16077,15834
+2025-08-01,Santiago–La Serena,12935,14170
+2025-09-01,Santiago–La Serena,12951,13073
+2025-10-01,Santiago–La Serena,12295,12527
+2025-11-01,Santiago–La Serena,13176,12477
+2025-12-01,Santiago–La Serena,14626,14322
+2026-01-01,Santiago–La Serena,16112,15149
+2026-02-01,Santiago–La Serena,17296,16241
+2026-03-01,Santiago–La Serena,16979,16059
+2026-04-01,Santiago–La Serena,16663,16609
+2026-05-01,Santiago–La Serena,16441,16339
+2026-06-01,Santiago–La Serena,16138,15746
+2026-07-01,Santiago–La Serena,16604,16035
+2024-12-01,Santiago–Puerto Montt,11464,10946
+2025-01-01,Santiago–Puerto Montt,12054,11898
+2025-02-01,Santiago–Puerto Montt,12370,12625
+2025-03-01,Santiago–Puerto Montt,11732,11906
+2025-04-01,Santiago–Puerto Montt,12094,11930
+2025-05-01,Santiago–Puerto Montt,12534,11718
+2025-06-01,Santiago–Puerto Montt,11075,11551
+2025-07-01,Santiago–Puerto Montt,12072,11649
+2025-08-01,Santiago–Puerto Montt,9990,10074
+2025-09-01,Santiago–Puerto Montt,9795,9483
+2025-10-01,Santiago–Puerto Montt,9175,9314
+2025-11-01,Santiago–Puerto Montt,9269,9384
+2025-12-01,Santiago–Puerto Montt,11890,10874
+2026-01-01,Santiago–Puerto Montt,12615,11973
+2026-02-01,Santiago–Puerto Montt,12759,12960
+2026-03-01,Santiago–Puerto Montt,12201,12300
+2026-04-01,Santiago–Puerto Montt,13106,12328
+2026-05-01,Santiago–Puerto Montt,12726,12343
+2026-06-01,Santiago–Puerto Montt,11382,11999
+2026-07-01,Santiago–Puerto Montt,12093,11993
+2024-12-01,Santiago–Temuco,15755,14516
+2025-01-01,Santiago–Temuco,16784,15773
+2025-02-01,Santiago–Temuco,17848,16933
+2025-03-01,Santiago–Temuco,16506,16759
+2025-04-01,Santiago–Temuco,16987,16770
+2025-05-01,Santiago–Temuco,16916,16522
+2025-06-01,Santiago–Temuco,16964,16063
+2025-07-01,Santiago–Temuco,16460,16669
+2025-08-01,Santiago–Temuco,14196,14816
+2025-09-01,Santiago–Temuco,12751,13948
+2025-10-01,Santiago–Temuco,12803,12964
+2025-11-01,Santiago–Temuco,13793,12927
+2025-12-01,Santiago–Temuco,16482,14796
+2026-01-01,Santiago–Temuco,16618,16288
+2026-02-01,Santiago–Temuco,18014,17185
+2026-03-01,Santiago–Temuco,16933,16894
+2026-04-01,Santiago–Temuco,17145,16973
+2026-05-01,Santiago–Temuco,17103,16738
+2026-06-01,Santiago–Temuco,16618,16255
+2026-07-01,Santiago–Temuco,17453,16601
