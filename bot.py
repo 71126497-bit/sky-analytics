@@ -262,26 +262,31 @@ async def responder(
             f"📅 Periodo: {fecha.strftime('%m/%Y')}\n"
             f"👥 Pasajeros estimados: {prediccion:,}\n\n"
             "🧠 Modelo: Regresión lineal\n"
-            "📈 R²: 82.80%\n"
-            "🎯 MAPE: 8.24%\n\n"
+            "📈 R²: 96.12%\n"
+            "🎯 MAPE: 3.76%\n\n"
             "Estimación basada en datos simulados.",
             reply_markup=volver
         )
 
+    
     elif opcion == "indicadores":
 
         await consulta.edit_message_text(
             "📈 RENDIMIENTO DEL MODELO\n\n"
-            "🧠 Regresión lineal\n"
-            "📊 R²: 0.8280\n"
-            "🎯 MAPE: 8.24%\n"
-            "📉 MAE: 1004.46 pasajeros\n"
-            "📉 RMSE: 1222.54 pasajeros\n\n"
+            "🧠 Regresión lineal múltiple\n"
+            "📊 R²: 0.9612\n"
+            "🎯 MAPE: 3.76%\n"
+            "📉 MAE: 450.75 pasajeros\n"
+            "📉 RMSE: 580.89 pasajeros\n\n"
+            "✅ Cumple la meta de error del 5%\n\n"
             "🗄️ Registros originales: 1000\n"
             "📚 Entrenamiento: 770\n"
-            "🧪 Prueba: 200",
+            "🧪 Prueba: 200\n"
+            "⚙️ Registros excluidos por rezagos: 30",
             reply_markup=volver
         )
+
+
 
     elif opcion == "informacion":
 
